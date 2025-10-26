@@ -56,6 +56,7 @@ public class Main3 {
 	{
 		Student result = null;
 		try {
+			
 		
 		result = studentList
 				 .stream()
@@ -67,6 +68,7 @@ public class Main3 {
 			
 		}
 		return result;
+		
 	}
 
 }

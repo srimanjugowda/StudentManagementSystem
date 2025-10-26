@@ -43,7 +43,7 @@ public class Main4 {
 		case 3:
 			printAllStudentData();
 			break;
-			
+						
 		case 4:
 			sortByName();
 			break;

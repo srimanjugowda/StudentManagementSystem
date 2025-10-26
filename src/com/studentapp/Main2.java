@@ -76,6 +76,7 @@ public class Main2 {
 	{
 		Student result = null;
 		try {
+			
 		
 		result = studentList
 				 .stream()
